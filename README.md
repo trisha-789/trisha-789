@@ -45,7 +45,7 @@ Hello! I'm **Trisha Guha**, a first-year B.Tech Computer Science & Engineering (
 ## 🛠️ My Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,html,css,js,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=!android,arduino,c,cpp,css,django,docker,dotnet,figma,firebase,flutter,git,github,html,hugo,ai,java,js,kotlin,linux,matlab,mongodb,nextjs,nginx,nodejs,oracle,ps,php,postgres,postman,python,pytorch,react,redux,tailwind,tensorflow,ts,unity,zapier&theme=dark" />
 </p>
 
 ---
